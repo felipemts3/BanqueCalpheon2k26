@@ -551,7 +551,7 @@ export default function PredictionsScreen({
                   onClick={() => handleClear(opt.id)}
                   className={`flex-1 py-3 rounded-button text-xs sm:text-sm uppercase tracking-[0.05em] transition-all ${
                     !hasAnswer
-                      ? "bg-white/15 text-paper"
+                      ? "bg-paper text-ink"
                       : "bg-ink/60 text-smoke/70 hover:text-paper"
                   } ${deadlinePassed ? "opacity-50 cursor-not-allowed" : "active:scale-[0.98]"}`}
                 >
@@ -562,8 +562,8 @@ export default function PredictionsScreen({
                   onClick={() => handlePrediction(opt.id, false)}
                   className={`flex-1 py-3 rounded-button text-xs sm:text-sm uppercase tracking-[0.05em] transition-all ${
                     hasAnswer && answer === false
-                      ? "bg-paper text-ink"
-                      : "bg-ink/60 text-smoke/70 hover:text-paper"
+                      ? "bg-red-600 text-paper"
+                      : "bg-ink/60 text-smoke/70 hover:text-red-400"
                   } ${deadlinePassed ? "opacity-50 cursor-not-allowed" : "active:scale-[0.98]"}`}
                 >
                   NÃO VAI VIR
